@@ -7,6 +7,12 @@ I am an Associate Professor at <a href="https://www.utwente.nl/en/eemcs/dacs/" t
 
  I act also as the Scientific Director of <a href="https://www.4tu.nl/nirict/" target="_blank">4TU.NIRICT</a> as of January 2025.
 
+
+
+Note to potential PhD candidates: <a href="https://utwentecareers.nl/en/vacancies/2668/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/" target="_blank"> We are looking for intellectually-driven excellent candidates with a proven background in wireless networking! </a> 
+Please note that I am not responding to emails with extended AI-generated text and many attachments for me to check if the profile fits. The profile we are looking for is well described and in case as a candidate you believe that you have a strong profile matching what we are looking for, please apply via the platform and we are very happy to consider you for the position. 
+ 
+
 News:
 
 - November'26: Attended <a href="https://www.lorentzcenter.nl/towards-resilient-cyber-physical-infrastructures.html" target="_blank"> Lorentz Workshop </a> on Resilient Critical Infrastructures and joined <a href="https://www.utwente.nl/en/climate-centre/climate-event/climate-event-2026/programme-2026/#parallel-sessions" target="_blank"> the panel</a> at UT Annual Climate Event 2026, co-hosted <a href="https://www.linkedin.com/posts/4tu-nirict_4tunirict-community-day-2026-after-movie-activity-7526320898346352640-lge7" target="_blank">4TU.NIRICT Community Day 2026</a>.
