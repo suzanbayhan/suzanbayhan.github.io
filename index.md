@@ -15,6 +15,8 @@ News:
 
 - Congratulations to Toni for <a href="https://ieeexplore.ieee.org/abstract/document/11777926" target="_blank> his paper </a> One Edge to Serve Both: A System Model for Joint 6G User Plane and Service Function Allocation that was presented at IEEE WiMob 2026. 
 
+- Congratulations to Shyam for <a href="https://research.utwente.nl/en/publications/as-security-profiles-for-secure-and-resilient-internet-paths/" target="_blank">his paper </a> AS Security Profiles for Secure and Resilient Internet Paths at <a href="https://conferences.sigcomm.org/co-next/2026/#!/renet" target="_blank">RE-NET workshop co-located with ACM CoNEXT 2026 </a>.  
+
 - Congratulations to Mehrdad for <a href="https://research.utwente.nl/en/publications/introducing-a-load-dependent-carbon-intensity-metric-to-improve-t/" target="_blank">his paper Introducing a Load Dependent Carbon Intensity Metric to Improve the Sustainability of Data Centers</a> at <a href="https://ieee-cybermatics2026.org/program/GreenCom" target="_blank">GreenCom 2026</a>.  See also all other MISD publications <a href="https://www.utwente.nl/en/misd/" target="_blank"> on the project website</a>. 
 
 - Congratulations to Tina for <a href="/pdf/26-rezaei-lliot.pdf" target="_blank">her paper LLIOT</a> at <a href="https://eurosp2026.ieee-security.org/" target="_blank">EuroS&P 2026</a>. See the LLIoT dataset and code <a href="https://github.com/Tina-Rezaei/LLIoT" target="_blank">here</a>. 
