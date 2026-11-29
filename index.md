@@ -9,7 +9,7 @@ I am an Associate Professor at <a href="https://www.utwente.nl/en/eemcs/dacs/" t
 
 News:
 
-- November'26: Attended <a href="https://www.lorentzcenter.nl/towards-resilient-cyber-physical-infrastructures.html" target="_blank"> Lorentz Workshop </a> on Resilient Critical Infrastructures and joined <a href="https://www.utwente.nl/en/climate-centre/climate-event/climate-event-2026/programme-2026/#parallel-sessions" target="_blank"> the panel</a> at UT Annual Climate Event 2026, co-hosted <a href="linkedin.com/posts/4tu-nirict_4tunirict-community-day-2026-after-movie-activity-7526320898346352640-lge7" target="_blank">4TU.NIRICT Community Day 2026</a>.
+- November'26: Attended <a href="https://www.lorentzcenter.nl/towards-resilient-cyber-physical-infrastructures.html" target="_blank"> Lorentz Workshop </a> on Resilient Critical Infrastructures and joined <a href="https://www.utwente.nl/en/climate-centre/climate-event/climate-event-2026/programme-2026/#parallel-sessions" target="_blank"> the panel</a> at UT Annual Climate Event 2026, co-hosted <a href="https://www.linkedin.com/posts/4tu-nirict_4tunirict-community-day-2026-after-movie-activity-7526320898346352640-lge7" target="_blank">4TU.NIRICT Community Day 2026</a>.
 
 - Congratulations to Tina for <a href="/pdf/26-rezaei-beyond.pdf" target="_blank">her paper </a> Beyond Smart Homes: Characterizing IoT Vulnerabilities Across Sectors, Vendors, and Products at <a href="https://wtmc.info/index.html#program/" target="_blank">ACM&CSS workshop  In 11th Workshop on Traffic Measurements for Cybersecurity (WTMC ’26) </a>. See dataset and code <a href="https://github.com/Tina-Rezaei/LLIoT" target="_blank">here</a>. 
 
