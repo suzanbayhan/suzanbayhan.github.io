@@ -13,7 +13,7 @@ News:
 
 - Congratulations to Tina for <a href="/pdf/26-rezaei-beyond.pdf" target="_blank">her paper </a> Beyond Smart Homes: Characterizing IoT Vulnerabilities Across Sectors, Vendors, and Products at <a href="https://wtmc.info/index.html#program/" target="_blank">ACM&CSS workshop  In 11th Workshop on Traffic Measurements for Cybersecurity (WTMC ’26) </a>. See dataset and code <a href="https://github.com/Tina-Rezaei/LLIoT" target="_blank">here</a>. 
 
-- Congratulations to Toni for <a href="https://ieeexplore.ieee.org/abstract/document/11777926" target="_blank> his paper </a> One Edge to Serve Both: A System Model for Joint 6G User Plane and Service Function Allocation that was presented at IEEE WiMob 2026. 
+- Congratulations to Toni for <a href="https://ieeexplore.ieee.org/abstract/document/11777926" target="_blank"> his paper </a> One Edge to Serve Both: A System Model for Joint 6G User Plane and Service Function Allocation that was presented at IEEE WiMob 2026. 
 
 - Congratulations to Shyam for <a href="https://research.utwente.nl/en/publications/as-security-profiles-for-secure-and-resilient-internet-paths/" target="_blank">his paper </a> AS Security Profiles for Secure and Resilient Internet Paths at <a href="https://conferences.sigcomm.org/co-next/2026/#!/renet" target="_blank">RE-NET workshop co-located with ACM CoNEXT 2026 </a>.  
 
